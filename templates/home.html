@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>RuralCare Connect</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card shadow-lg mt-5 p-4">
+
+<h2 class="text-center text-primary">
+🏥 RuralCare Connect
+</h2>
+
+<p class="text-center">
+AI Powered Telemedicine for Rural Healthcare
+</p>
+
+<form action="/predict" method="POST">
+
+<div class="row">
+
+<div class="col-md-6">
+
+<label class="form-label">
+Fever
+</label>
+
+<select class="form-select" name="fever">
+
+<option value="1">Yes</option>
+
+<option value="0">No</option>
+
+</select>
+
+</div>
+
+<div class="col-md-6">
+
+<label class="form-label">
+Cough
+</label>
+
+<select class="form-select" name="cough">
+
+<option value="1">Yes</option>
+
+<option value="0">No</option>
+
+</select>
+
+</div>
+
+</div>
+
+<br>
+
+<div class="row">
+
+<div class="col-md-6">
+
+<label class="form-label">
+Headache
+</label>
+
+<select class="form-select" name="headache">
+
+<option value="1">Yes</option>
+
+<option value="0">No</option>
+
+</select>
+
+</div>
+
+<div class="col-md-6">
+
+<label class="form-label">
+Fatigue
+</label>
+
+<select class="form-select" name="fatigue">
+
+<option value="1">Yes</option>
+
+<option value="0">No</option>
+
+</select>
+
+</div>
+
+</div>
+
+<br>
+
+<div class="text-center">
+
+<button class="btn btn-primary btn-lg">
+
+Predict Disease
+
+</button>
+
+</div>
+
+</form>
+
+{% if result %}
+
+<div class="alert alert-success mt-4 text-center">
+
+<h4>Prediction Result</h4>
+
+<h2>{{ result }}</h2>
+
+<p>This is an AI-based preliminary prediction. Please consult a doctor for a confirmed diagnosis.</p>
+
+</div>
+
+{% endif %}
+
+</div>
+
+</div>
+
+</body>
+
+</html>

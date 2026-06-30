@@ -1,0 +1,13 @@
+Fever,Cough,Headache,Fatigue,Disease
+1,1,1,1,Flu
+1,1,0,1,Flu
+1,0,1,1,Viral Fever
+1,0,1,0,Viral Fever
+0,1,0,1,Common Cold
+0,1,0,0,Common Cold
+1,1,1,0,Flu
+1,0,0,1,Viral Fever
+0,1,1,0,Common Cold
+1,0,0,0,Viral Fever
+0,1,1,1,Common Cold
+1,1,0,0,Flu
